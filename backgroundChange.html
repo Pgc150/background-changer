@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>bgchanger</title>
+    <style>
+        /* *{
+            background-color: darkolivegreen;
+        } */
+         body{
+            background-color: olivedrab;
+         }
+        .container{
+            display: flex;
+            justify-content: center;
+            
+        }
+         .btn{
+            border-radius: 5px;
+            margin: 5px;
+            padding: 10px;
+            font-weight: bolder;
+         }
+         .btn:hover{
+            transform: scale(1.5);
+            transition: 0.5s;
+            cursor: pointer;
+         }
+
+         .box{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 5px;
+            border: 2px solid black;
+            border-radius: 5px;
+            background-color: aquamarine;
+         }
+
+    </style>
+</head>
+<body>
+
+    <div class="container" id="container">
+        <div class="box">
+            <button class="btn" id="red" style="background-color: red;" onclick=(bgChange1()) >Red</button>
+            <button class="btn" style="background-color: green;" onclick=(bgChange2())>Green</button>
+            <button class="btn" style="background-color: violet;" onclick=(bgChange3())>Violet</button>
+            <button class="btn" style="background-color: orangered;" onclick=(bgChange4())>Orange</button>
+            <button class="btn" style="background-color: blueviolet;" onclick=(bgChange5())>Blue</button>
+            <button class="btn" style="background-color: pink;" onclick=(bgChange6())>Pink</button>
+            <button class="btn" style="background-color: purple;" onclick=(bgChange7())>Purple</button>
+            <button class="btn" style="background-color: yellow;" onclick=(bgChange8())>Yellow</button>
+        </div>
+    </div>
+    <script>
+          
+          let colarray = ["red","green","violet","orangered","blueviolet","pink","purple","yellow"]
+          function bgChange1(){
+            document.getElementsByTagName("body")[0].style.background=colarray[0];
+
+            }
+
+            function bgChange2(){
+             document.getElementsByTagName("body")[0].style.background=colarray[1];
+            }
+
+            function bgChange3(){
+             document.getElementsByTagName("body")[0].style.background=colarray[2];
+            }
+            function bgChange4(){
+            
+             document.getElementsByTagName("body")[0].style.background=colarray[3];
+
+            }
+
+            function bgChange5(){
+            
+             document.getElementsByTagName("body")[0].style.background=colarray[4];
+
+            }
+
+            function bgChange6(){
+            
+             document.getElementsByTagName("body")[0].style.background=colarray[5];
+
+            }
+
+            function bgChange7(){
+            
+             document.getElementsByTagName("body")[0].style.background=colarray[6];
+
+            }
+
+            function bgChange8(){
+            
+             document.getElementsByTagName("body")[0].style.background=colarray[7];
+
+            }
+         
+    </script>
+</body>
+</html>
